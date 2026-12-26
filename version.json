@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "8.2.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.2.0/HOLDLINE-v8.2-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.2.0",
-  "notes": "스킬 개편(즉발 번개·화차 완화·화포 0.75초 예고·허리케인) · 액티브 2슬롯 + 5대 조합 진화 · 좌상단 XP 바 수정 · 저체력 5초 경고 · 여수 판옥선 CF 인트로 · 12322 클린 UI(5국 랜덤 타이틀) · 점선 경로 제거 · 3분 밸런스 · 오디오 리마스터",
+  "versionCode": 16,
+  "versionName": "8.3.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.3.0/HOLDLINE-v8.3-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.3.0",
+  "notes": "미니 거북선 공전(허리케인 교체 확정) · 전역 VFX 축소 · CH.1 줌 0.68 · 자석 1.2%/9초 · XP 곡선 Lv.8~9 · 정예 3패턴 · 조합 규칙 수정(최대 2회) · 묵직한 SFX 11종 · 12354 앱 아이콘 · 홈 마감 · 하단 네비",
   "force": false
 }
