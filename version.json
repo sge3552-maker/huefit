@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "8.4.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.4.0/HOLDLINE-v8.4-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.4.0",
-  "notes": "거북선 공전 아이콘 교체 · 거상 고유 스킬(기공신포·뇌전탄·회전창·비격진천뢰) · 조합(기공신포·연환/불새소환) · 정예 배너/격파 팝업 정렬 · 5화면 UI 마감",
+  "versionCode": 18,
+  "versionName": "8.5.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.5.0/HOLDLINE-v8.5-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.5.0",
+  "notes": "홈 중복 네비 바 삭제 · 화면 순서 정리 · 영웅 전용 스킬 분리 · 저체력 빨간 테두리 즉시 해제 · 기공신포 수채화 VFX · 조합 확정 보장 · ★ 진화 전용 · 카드 3줄 다이어트",
   "force": false
 }
