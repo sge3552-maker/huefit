@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "8.6.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.6.0/HOLDLINE-v8.6-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.6.0",
-  "notes": "4영웅 CH.1 이원 구도(zoom 0.48/2.11) · 고퀄 스킬 아이콘 12종 · 전용 SFX 8종 · 기본공격 VFX · 주몽 시트 · 강강수월래·만천화우·원작 스킬명 · 4+1 슬롯",
+  "versionCode": 20,
+  "versionName": "8.7.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.7.0/HOLDLINE-v8.7-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.7.0",
+  "notes": "이순신 CH.1 광역 탑뷰 통일(배경 전체 가시·zoom 0.48) · 40챕터 전면 오픈 · 수상전 영웅 숨김+기함 전투 · 스킬 10종 컷신 개편(★홍이포 연사 · ★조선 왕립 신궁대/★만천화우)",
   "force": false
 }
