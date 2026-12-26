@@ -1,8 +1,8 @@
 {
-  "versionCode": 14,
-  "versionName": "8.1.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.1.0/HOLDLINE-v8.1-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.1.0",
-  "notes": "수채화 스킬 아이콘 10종 · 금박/옥색 LEVEL UP 카드 · 황금 보물상자 룰렛 · 스킬 도감 · 깔끔 사극 VFX · APK 용량 다이어트(107.6→59.1MB) · 자동 업데이트",
+  "versionCode": 15,
+  "versionName": "8.2.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.2.0/HOLDLINE-v8.2-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.2.0",
+  "notes": "스킬 개편(즉발 번개·화차 완화·화포 0.75초 예고·허리케인) · 액티브 2슬롯 + 5대 조합 진화 · 좌상단 XP 바 수정 · 저체력 5초 경고 · 여수 판옥선 CF 인트로 · 12322 클린 UI(5국 랜덤 타이틀) · 점선 경로 제거 · 3분 밸런스 · 오디오 리마스터",
   "force": false
 }
