@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "8.3.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.3.0/HOLDLINE-v8.3-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.3.0",
-  "notes": "미니 거북선 공전(허리케인 교체 확정) · 전역 VFX 축소 · CH.1 줌 0.68 · 자석 1.2%/9초 · XP 곡선 Lv.8~9 · 정예 3패턴 · 조합 규칙 수정(최대 2회) · 묵직한 SFX 11종 · 12354 앱 아이콘 · 홈 마감 · 하단 네비",
+  "versionCode": 17,
+  "versionName": "8.4.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.4.0/HOLDLINE-v8.4-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.4.0",
+  "notes": "거북선 공전 아이콘 교체 · 거상 고유 스킬(기공신포·뇌전탄·회전창·비격진천뢰) · 조합(기공신포·연환/불새소환) · 정예 배너/격파 팝업 정렬 · 5화면 UI 마감",
   "force": false
 }
