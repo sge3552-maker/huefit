@@ -1,8 +1,8 @@
 {
-  "versionCode": 25,
-  "versionName": "9.2.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.2.0/HOLDLINE-v9.2-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.2.0",
-  "notes": "V9.2 손그림 수채화 HQ VFX 6종(512셀)+셰이더 3종(water_shimmer·cloud_shadow·unified_grade)+접촉 그림자 12곳 · 이순신 16:9 가로 월드 4622×2600(여백 0px) · CH.2~10 도입 영상 36편 온디맨드(캐시→HTTP→SHA-256→재생→오프라인 SKIP)",
+  "versionCode": 26,
+  "versionName": "9.3.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.3.0/HOLDLINE-v9.3-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.3.0",
+  "notes": "V9.3.0 이순신 16:9 가로 전면 개편 — 가로 UI 1.35×(HUD·일시정지·레벨업 카드) · 도입 영상 풀스크린 · 치비 수채화 이순신 · CH.4 고정 반원 학익진 16척+일제 포격 · CH.10 거대 천수각 왜장 기함 · 유닛 1.25~1.3× · intros-v2",
   "force": false
 }
