@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "9.7.1",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.7.1/HOLDLINE-v9.7.1-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.7.1",
-  "notes": "V9.7.1 거상 6개국 대통합 — 대만 신규 국가 · 오픈 14영웅(일본 오다 노부츠나·모치즈키 치요메 · 중국 조승훈·화목란 · 대만 정성공·해신 마조 · 로마 율리우스 카이사르·제노비아 · 미국 조지 워싱턴·해리엇 터브먼) · 신규 10영웅 100챕터 · 나라별 적 14종(전쟁 코끼리·레드코트)·보스 10종(이마가와·한신·코이에트·흑교룡·한니발·콘월리스) · 순수 수채화 배경 20종(모눈 0%) · 홈 7장(올스타 v4·대만 v2) · 국가 선택 6등분 전부 해금 · 거상 UI 2차 통일 · 업데이트 내역 V9.7.1",
+  "versionCode": 35,
+  "versionName": "9.7.2",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.7.2/HOLDLINE-v9.7.2-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.7.2",
+  "notes": "V9.7.2 1:1 레이드 보스전 & 미니게임 16종 실구현 — CH.10 전 영웅 1:1 레이드(잡몹 0·시작 스킬 10개·0.6초 즉시 보스·원형/부채꼴/돌진 예고선·2페이즈 광폭화·처치 즉시 클리어) · 이순신 CH.10 판옥선 단독(거북선 0) · 미니게임 기믹 16종 실구현 · 10영웅 100챕터 engine_type 연결 · 주몽 순수 활/화살(화포 0) · 무기별 방향 VFX · 전 14영웅 공격 모션 · 필살기 4단계 모션 · 해상전 영웅 0명 · 장수 선택 거상 카드·원형 초상화·매끈 그라데이션",
   "force": false
 }
