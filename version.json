@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "9.4.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.4.0/HOLDLINE-v9.4.0-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.4.0",
-  "notes": "V9.4.0 이순신 전 10챕터 하늘 스폰·함선 겹침 박멸 — 실측 바다 영역(SeaBounds) 클램프로 하늘 스폰 34→0 · 함선 실폭 분리 솔버(겹침 최대 42→4쌍) · CH.10 보스 흘수선 수면 안착·화염 브레스 뱃머리→왼쪽(영웅 아래) · CH.1 카드1 「판옥선 지원」 3줄·아이콘 일치 · CH.7 불타는 갑판 배경",
+  "versionCode": 29,
+  "versionName": "9.5.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.5.0/HOLDLINE-v9.5.0-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.5.0",
+  "notes": "V9.5.0 타격감(게임필) TOP3 · 채도/명도 역전 수리(배경 리세드·적 틴트·영웅 금빛 고리) · 0~3분 도파민 커브(첫 레벨업 ~10초·상한 5단·2:40 피버 전 챕터) · 연구 A P0 버그 2종(w_spin·CH.2~10 정예)",
   "force": false
 }
