@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "9.7.2",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.7.2/HOLDLINE-v9.7.2-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.7.2",
-  "notes": "V9.7.2 1:1 레이드 보스전 & 미니게임 16종 실구현 — CH.10 전 영웅 1:1 레이드(잡몹 0·시작 스킬 10개·0.6초 즉시 보스·원형/부채꼴/돌진 예고선·2페이즈 광폭화·처치 즉시 클리어) · 이순신 CH.10 판옥선 단독(거북선 0) · 미니게임 기믹 16종 실구현 · 10영웅 100챕터 engine_type 연결 · 주몽 순수 활/화살(화포 0) · 무기별 방향 VFX · 전 14영웅 공격 모션 · 필살기 4단계 모션 · 해상전 영웅 0명 · 장수 선택 거상 카드·원형 초상화·매끈 그라데이션",
+  "versionCode": 36,
+  "versionName": "9.7.3",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.7.3/HOLDLINE-v9.7.3-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.7.3",
+  "notes": "V9.7.3 로고 v2 #2 교체 & UI·고증 통합 — 홈 타이틀 로고 v2 #2(거상×민화 따뜻한 붓글씨+주홍 도장 · 1088×321 실비율 기준 중앙 배치) · 이순신 CH.10 보스 경고가 '노량 결전' HUD 바와 겹치던 문제 수리(겹침 0px) · CH.10 시작 스킬 10개 모달 '전투 준비! 시작 스킬 선택 (N/10)' · 거상풍 1:1 레이드 UI 프레임(CH.10 보스 HP바·심홍/황금화염 2페이즈 채움·착탄 예고 링·핵심 목표 HP바·관문 금 화살표) · 고증 P1 13건 수정 · 신규 10영웅 48챕터 미니게임 매핑 보강",
   "force": false
 }
