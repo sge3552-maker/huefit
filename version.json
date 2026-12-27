@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "8.9.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.9.0/HOLDLINE-v8.9-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.9.0",
-  "notes": "3번 BOLD 진한 먹선 40장 배경+53 스프라이트 내장 · 적 처치 0.38초 붉은/먹색 잔상+먹·연기 · 40챕터 고정 출구+건축물/지형 충돌 · 주몽 CH.2 뗏목/도하+징검다리+물보라 · 주몽 CH.1~6 전체 지도 고정+청록 잔상 · 적 밀도 ↑",
+  "versionCode": 23,
+  "versionName": "9.0.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.0.0/HOLDLINE-v9.0-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.0.0",
+  "notes": "V9.0 필살기 돌파(3분 한지 버튼·컷인·40챕터 대사 음성·적 전멸·출구 개방) · 적 회전 넉백 날아감 · 이순신 16:9 가로 자동 회전+안내 팝업 · 전 40챕터 풀맵 · P0 미니게임 11챕터 · CLEAN: EXIT 오픈 전 숨김·맑은 수채화 배경·UI 다이어트·스킬 VFX 확대/장기화·스킬 템포·적 밀도 완화",
   "force": false
 }
