@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "9.0.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.0.0/HOLDLINE-v9.0-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.0.0",
-  "notes": "V9.0 필살기 돌파(3분 한지 버튼·컷인·40챕터 대사 음성·적 전멸·출구 개방) · 적 회전 넉백 날아감 · 이순신 16:9 가로 자동 회전+안내 팝업 · 전 40챕터 풀맵 · P0 미니게임 11챕터 · CLEAN: EXIT 오픈 전 숨김·맑은 수채화 배경·UI 다이어트·스킬 VFX 확대/장기화·스킬 템포·적 밀도 완화",
+  "versionCode": 24,
+  "versionName": "9.1.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.1.0/HOLDLINE-v9.1-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.1.0",
+  "notes": "V9.1 미니게임 40/40(P1 22·P2 7·신규 액티브 9종 → 총 12종·전용 카드 171) · 뱀서류 추적 카메라+가변 줌 1.45↔1.15 · 이순신 16:9 가로 배경 1280×720 10장+HQ 거북선·판옥선·이순신 · CLEAN: 적 BOLD 폐기·간격 ×1.65·빨간 톱니 별/단색 화살 폐기·크림 베일 4%·폭발 ×0.55",
   "force": false
 }
