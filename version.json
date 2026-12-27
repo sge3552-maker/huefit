@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "8.7.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.7.0/HOLDLINE-v8.7-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.7.0",
-  "notes": "이순신 CH.1 광역 탑뷰 통일(배경 전체 가시·zoom 0.48) · 40챕터 전면 오픈 · 수상전 영웅 숨김+기함 전투 · 스킬 10종 컷신 개편(★홍이포 연사 · ★조선 왕립 신궁대/★만천화우)",
+  "versionCode": 21,
+  "versionName": "8.8.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.8.0/HOLDLINE-v8.8-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.8.0",
+  "notes": "이순신 CH.1~10 공식 레퍼런스 12113~12122 전면 교체 · 배 위에 이순신 표시 · 기함 290px(거북선/판옥선) · 한산도 학익진 16척 · 명량 소용돌이 · 노량 푸른 화염 기공신포 · 황금 강강수월래 · 보스 화염 브레스",
   "force": false
 }
