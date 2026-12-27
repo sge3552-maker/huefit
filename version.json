@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "9.6.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.6.0/HOLDLINE-v9.6.0-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.6.0",
-  "notes": "V9.6.0 40/40 대통합 — 모눈 0% 순수 수채화 배경 40/40 · 온디맨드 사운드트랙 24곡(오프닝 A·B·C·D 로테이션 · 40챕터 전장 매핑 · 보스 env_12 크로스페이드) · 이순신 목표 내레이션 10편 + 투명 큰 영화 자막(CH.3 거북선 데뷔 · 360° 포문) · 홍이포 연사 → 천자총통(새 아이콘·VFX) · 주몽 기마 궁수 · 김유신 lance·최무선 rocket_mortar · 비격진천뢰 거대 돔 대폭발 · 성벽 사다리·충차 · 장수 선택 4스타일 + 인게임 시트 0프레임 · 5개국 배너 · 12408 좌상단 LV/HP/XP 바 오버플로 수정 · 업데이트 내역 팝업",
+  "versionCode": 32,
+  "versionName": "9.6.1",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.6.1/HOLDLINE-v9.6.1-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.6.1",
+  "notes": "V9.6.1 고증 P0/P1 박멸 · 수채화 VFX 3종 · 실기기 피드백 — 고증: 주몽 화포 0(신궁대 지원) · 이순신 CH.9·10 거북선 0(판옥선) · 김유신 화포 0(투석기 지원) · 최무선 오다 노부츠나 → 왜구 부장/두목/거대 왜구 기함 · 김유신 대야성·평양성 연대순 · VFX: 비격진천뢰 황금 돔 · 화룡진천뢰 불기둥 · 뇌전탄(번개 화살 → 하늘 번개 기둥) · 최무선 CH.10 ally_cannon 자동 포격 0 버그 수정 · 해안 포대 예고선 · 이순신 CH.3 거북선 단독(등껍질 위 사람 0) · CH.9 노량 판옥선 · 한산도 학익진 기본 4척 → 레벨업 16척 성장 · 적 왜선 포켓 경계 · 장수 선택 2번 세로 카드 8장 수집형 UI(스와이프 · 하단 잘린 이름 글자 삭제) · 나라 선택 5개국 배너 풀블리드 + 스크림 · 오프닝 BGM 1곡 유지(전투 진입 시에만 크로스페이드) · 도입/버튼 띠용·띵띵 효과음 0% · 세로 HUD 정돈 · 배너 축소(출구 가림 0) · 가로 WAVE/목표 가독성 · 타격감(순백 플래시 0.07~0.10초 · 스파크 · 데미지 숫자 100%)",
   "force": false
 }
