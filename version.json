@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "8.8.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.8.0/HOLDLINE-v8.8-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.8.0",
-  "notes": "이순신 CH.1~10 공식 레퍼런스 12113~12122 전면 교체 · 배 위에 이순신 표시 · 기함 290px(거북선/판옥선) · 한산도 학익진 16척 · 명량 소용돌이 · 노량 푸른 화염 기공신포 · 황금 강강수월래 · 보스 화염 브레스",
+  "versionCode": 22,
+  "versionName": "8.9.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v8.9.0/HOLDLINE-v8.9-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v8.9.0",
+  "notes": "3번 BOLD 진한 먹선 40장 배경+53 스프라이트 내장 · 적 처치 0.38초 붉은/먹색 잔상+먹·연기 · 40챕터 고정 출구+건축물/지형 충돌 · 주몽 CH.2 뗏목/도하+징검다리+물보라 · 주몽 CH.1~6 전체 지도 고정+청록 잔상 · 적 밀도 ↑",
   "force": false
 }
