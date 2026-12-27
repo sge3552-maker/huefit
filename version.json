@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "9.7.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.7.0/HOLDLINE-v9.7.0-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.7.0",
-  "notes": "V9.7.0 거상·민화 3등신 대통합 — 영웅 4+기마 주몽·적 4종·보스 2종(오다 노부츠나·고대 성주)·함선 5종(철갑 거북선·판옥선·고려 전선·왜선·아타케부네)·VFX 12종(일반공격 4 · 기공신포·천자총통·비격진천뢰·뇌전탄 · 크리티컬 참격·화염 연꽃·얼음 결정·대북 충격파) · 국가 선택 5등분 풀블리드(스크림 0·초상화 0·CTA 제거·카드 탭→장수 선택) · 홈 6장 + 상단 22% 황금 먹선 HOLDLINE 로고 · 거상 감성 UI 1차(홈 버튼·국가 라벨·전투 HUD 프레임 = 흑갈 목재·먹선·앤틱 금테·한지) · CH.3 거북선 단독·CH.4 학익진 4→16·BGM 1곡·UI음 0 유지",
+  "versionCode": 34,
+  "versionName": "9.7.1",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.7.1/HOLDLINE-v9.7.1-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.7.1",
+  "notes": "V9.7.1 거상 6개국 대통합 — 대만 신규 국가 · 오픈 14영웅(일본 오다 노부츠나·모치즈키 치요메 · 중국 조승훈·화목란 · 대만 정성공·해신 마조 · 로마 율리우스 카이사르·제노비아 · 미국 조지 워싱턴·해리엇 터브먼) · 신규 10영웅 100챕터 · 나라별 적 14종(전쟁 코끼리·레드코트)·보스 10종(이마가와·한신·코이에트·흑교룡·한니발·콘월리스) · 순수 수채화 배경 20종(모눈 0%) · 홈 7장(올스타 v4·대만 v2) · 국가 선택 6등분 전부 해금 · 거상 UI 2차 통일 · 업데이트 내역 V9.7.1",
   "force": false
 }
