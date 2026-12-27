@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "9.5.1",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.5.1/HOLDLINE-v9.5.1-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.5.1",
-  "notes": "V9.5.1 CH.4 한산도 학익진 ∪ 말굽 반전 수리(적 스폰 포켓을 감쌈) · 해상전 단독 함대+소환 아군 독립 배회 · 이순신 사거리 ×1.55·지휘 모션·CH.3 함포/화살 · 스킬 쿨 ×2.0 · 기공신포 4기둥 VFX+AUTO · 전리품 룰렛 68%×78%+변화 2줄 · 필살기=대시 버튼 전환 · 함선 250px 1:1(엘리트 ×1.3·보스 ×1.9) · 강강수월래 기함 바깥 궤도 · CH.1 수영·회복 카드 제외·16:9 도입 영상 · 학익진 포격 ×0.45·적 HP ×1.70",
+  "versionCode": 31,
+  "versionName": "9.6.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.6.0/HOLDLINE-v9.6.0-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.6.0",
+  "notes": "V9.6.0 40/40 대통합 — 모눈 0% 순수 수채화 배경 40/40 · 온디맨드 사운드트랙 24곡(오프닝 A·B·C·D 로테이션 · 40챕터 전장 매핑 · 보스 env_12 크로스페이드) · 이순신 목표 내레이션 10편 + 투명 큰 영화 자막(CH.3 거북선 데뷔 · 360° 포문) · 홍이포 연사 → 천자총통(새 아이콘·VFX) · 주몽 기마 궁수 · 김유신 lance·최무선 rocket_mortar · 비격진천뢰 거대 돔 대폭발 · 성벽 사다리·충차 · 장수 선택 4스타일 + 인게임 시트 0프레임 · 5개국 배너 · 12408 좌상단 LV/HP/XP 바 오버플로 수정 · 업데이트 내역 팝업",
   "force": false
 }
