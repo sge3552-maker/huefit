@@ -1,8 +1,8 @@
 {
-  "versionCode": 37,
-  "versionName": "9.8.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.8.0/HOLDLINE-v9.8.0-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.8.0",
-  "notes": "V9.8.0 3단 합체 — Jotunnslayer 비주얼(황토 그라디언트·통일 대각선 그림자·초슬림 다크골드 HUD·보스 붉은 빛기둥·흰/금 세리프 데미지 숫자) · 확대 사냥 1.45× ↔ 디펜스 전술 줌아웃 0.94× 동적 카메라 + 우상단 미니맵 + 화면 밖 경고 핑 + 🔍 줌 토글 · 주몽 20초 V2(과도한 히트스톱 제거 ≤0.035초) · 방어선 전제 12챕터(나가시노·밸리포지 등) 활성화",
+  "versionCode": 38,
+  "versionName": "9.8.1",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.8.1/HOLDLINE-v9.8.1-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.8.1",
+  "notes": "V9.8.1 컨셉 연출 실구현 — 3단 시네마틱 카메라(1.55↔1.15↔0.95)+수동 4단 토글 · 성벽 궁수 성가퀴 안착 · 황금 LEVEL UP! 카드(계열 발광·호버·선택!) · COMBO ×N 카운터 · 공격 모션 3단(예비→런지/반동→복귀 cubic)+스미어 아크+머즐 플래시+함선 물보라 · 적/보스 리액션·텔레그래프 웅크림 · 보스 빛기둥 가산 레이어 · 필살기 999! 황금 폭발 · 이동 가감속·걷기 동기화·벽 미끄러짐·조이스틱 스무딩·적군 분리 감쇠",
   "force": false
 }
