@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "9.8.2",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.8.2/HOLDLINE-v9.8.2-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.8.2",
-  "notes": "V9.8.2 정밀 감사 전수 수리 — 조선 4영웅 공격 4f(이순신·주몽 기마/보행·김유신·최무선) · 해리엇 터브먼 시안 B · 왼쪽 공격 회전 반전 수정 · 피해/VFX/화살을 타격 정점(0.10s)에 동기 · 고공속 가변 atk_dur(0.22~0.34)+최소 간격 0.16s · 진폭 상향(런지 24px·회전 27°·스쿼시 1.24/0.82)+스미어 4겹+발사 스미어 · 배틀 텍스처 지연 로드+종료 해제 · 성벽 궁수 13챕터(방어선 12+이순신 CH.6) · 홈 지갑 겹침 0px · 보스 경고 고대비 패널 · 신규 10영웅/적 크기 정규화 · 폰트 108음절 결손 0 · BGM 96k · WAV→OGG · 미참조 텍스처 정리 (APK 58.60 MiB · 여유 5.40 MiB)",
+  "versionCode": 40,
+  "versionName": "9.9.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.9.0/HOLDLINE-v9.9.0-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.9.0",
+  "notes": "V9.9.0 유료 에셋 대이식 — SEAMPROOF 64프레임 VFX 15시트(김유신 360° 회전참 fire_slash×4+shockwave_fire · 주몽 화살비 impact_fire+explosion_fire · 뇌전탄 lightning_bolt 8줄기+electric_sparks+shockwave_plasma · 필살기 999! explosion_fire+energy_burst+smoke_plume · 보스 빛기둥 flame_column+arcane_portal) · Ancient Battle Sounds 41종(검격·창·활·화포·전투북·기병 돌격·승리/패배·레벨업 · 42슬롯 교체 + 4영웅 전용 8키) · MONKA24 Oriental UI 25컴포넌트(타이머 명패·COMBO 판·미니맵 창틀·HP/XP 게이지·보스 경고 배지·LEVEL UP! 명패+카드 모서리 금장식) · V9.9.0 1단계 스타일리시 리빌드(황토/설원 성문·대군 52~76·초슬림 HUD·바운스+흙먼지+잔상) + V9.8.2 수리 전부 유지 (APK 60.81 MiB · AI 크레딧 0장)",
   "force": false
 }
