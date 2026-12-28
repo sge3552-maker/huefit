@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "9.7.3",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.7.3/HOLDLINE-v9.7.3-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.7.3",
-  "notes": "V9.7.3 로고 v2 #2 교체 & UI·고증 통합 — 홈 타이틀 로고 v2 #2(거상×민화 따뜻한 붓글씨+주홍 도장 · 1088×321 실비율 기준 중앙 배치) · 이순신 CH.10 보스 경고가 '노량 결전' HUD 바와 겹치던 문제 수리(겹침 0px) · CH.10 시작 스킬 10개 모달 '전투 준비! 시작 스킬 선택 (N/10)' · 거상풍 1:1 레이드 UI 프레임(CH.10 보스 HP바·심홍/황금화염 2페이즈 채움·착탄 예고 링·핵심 목표 HP바·관문 금 화살표) · 고증 P1 13건 수정 · 신규 10영웅 48챕터 미니게임 매핑 보강",
+  "versionCode": 37,
+  "versionName": "9.8.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.8.0/HOLDLINE-v9.8.0-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.8.0",
+  "notes": "V9.8.0 3단 합체 — Jotunnslayer 비주얼(황토 그라디언트·통일 대각선 그림자·초슬림 다크골드 HUD·보스 붉은 빛기둥·흰/금 세리프 데미지 숫자) · 확대 사냥 1.45× ↔ 디펜스 전술 줌아웃 0.94× 동적 카메라 + 우상단 미니맵 + 화면 밖 경고 핑 + 🔍 줌 토글 · 주몽 20초 V2(과도한 히트스톱 제거 ≤0.035초) · 방어선 전제 12챕터(나가시노·밸리포지 등) 활성화",
   "force": false
 }
