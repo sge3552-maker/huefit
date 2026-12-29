@@ -1,8 +1,8 @@
 {
-  "versionCode": 40,
-  "versionName": "9.9.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v9.9.0/HOLDLINE-v9.9.0-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v9.9.0",
-  "notes": "V9.9.0 유료 에셋 대이식 — SEAMPROOF 64프레임 VFX 15시트(김유신 360° 회전참 fire_slash×4+shockwave_fire · 주몽 화살비 impact_fire+explosion_fire · 뇌전탄 lightning_bolt 8줄기+electric_sparks+shockwave_plasma · 필살기 999! explosion_fire+energy_burst+smoke_plume · 보스 빛기둥 flame_column+arcane_portal) · Ancient Battle Sounds 41종(검격·창·활·화포·전투북·기병 돌격·승리/패배·레벨업 · 42슬롯 교체 + 4영웅 전용 8키) · MONKA24 Oriental UI 25컴포넌트(타이머 명패·COMBO 판·미니맵 창틀·HP/XP 게이지·보스 경고 배지·LEVEL UP! 명패+카드 모서리 금장식) · V9.9.0 1단계 스타일리시 리빌드(황토/설원 성문·대군 52~76·초슬림 HUD·바운스+흙먼지+잔상) + V9.8.2 수리 전부 유지 (APK 60.81 MiB · AI 크레딧 0장)",
+  "versionCode": 41,
+  "versionName": "10.0.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v10.0.0/HOLDLINE-v10.0.0-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v10.0.0",
+  "notes": "V10.0.0 V4.9.1 「선명판」 게임 접목 + 4대 업그레이드 — 새 설원/황토 성문 배경·먹 테두리 영웅/적군·먹선 소나무/바위 프롭 · 스킬 VFX 선명하게(화살 4색 먹테+백열 코어 · 화살비 지면 예고링→착탄 링 · 뇌전 가지 2줄 · 회전참 초승달 아크 3겹 · 히트스톱/펀치) · 자연스러운 갤럽(2비트 바운드·피치·스쿼치 + 꼬리/깃털 흔들림) · 이동 시 눈먼지(발굽 먹테 퍼프·흰눈 자국·파편) · 대작 필살기(먹 붓 예고→나선 리본 5줄기→파도 참격→一 획→30발 일제→잔불, 2.4초) (APK 60.85 MiB · AI 크레딧 0장)",
   "force": false
 }
