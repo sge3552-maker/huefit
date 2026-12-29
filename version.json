@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "10.1.0",
-  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v10.1.0/HOLDLINE-v10.1.0-debug.apk",
-  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v10.1.0",
-  "notes": "V10.1.0 V4.9.1 「선명판」 진짜 에셋 통째 이식 — V10.0.0 의 구 배경·벡터 덧칠을 걷어내고 V4.9.1 파이프라인의 실제 래스터 그대로: 실사 합성 2560×1440 플레이트(원경 설산·키잉 성문·V4.7 먹 소나무/바위/목책/화로/군기, 설원·황토) · 주몽 hero49 8방향 갤럽 4f·공격 3f · V4.7 적군 수묵 보병 8방향 120프레임 팩 · V4.9.1 프리멀트 화살 4종·화살비·예고 마커·착탄 5종·ultimate_burst (SEAMPROOF 주황 덩어리 제거) (APK 59.91 MiB · AI 크레딧 0장)",
+  "versionCode": 43,
+  "versionName": "10.2.0",
+  "apkUrl": "https://github.com/sge3552-maker/huefit/releases/download/v10.2.0/HOLDLINE-v10.2.0-debug.apk",
+  "releaseUrl": "https://github.com/sge3552-maker/huefit/releases/tag/v10.2.0",
+  "notes": "V10.2.0 1등 벤치마크 Top 5 · 세로 9:16 — U1 시인성(영웅 3px 먹+2px 한지 외곽선 · 적 먹 회색조 · 여백 44px/겹침 ≤2 · 0:30=30→8:00=78 · 2차 VFX ≤0.5) · U2 첫 30초 후크(0:08 첫 레벨업 카드 액티브 확정 · 0:25 첫 돌격 · t_first_levelup 6.95s · kills(30) 86) · U3 손맛 사다리(히트스톱 치명 0.045/정예 0.075/보스 0.095/레벨업 0.045 · 킬 팝 0.08s · 콤보 피치 1.00~1.36 · 픽업 +1반음/10 · 상자 BGM 컷+징글 · 흔들림 12/18/26px) · U4 한 손 HUD(상단 5요소 · 버튼 2개 96/104px · 하단 60% 플로팅 조이스틱) · U5 주몽 1명 10분(0:45 정예→3:00 진화→4:30 봉쇄 60초→6:30 물결→8:54 피버→9:30 최종보스 3페이즈·999!·출구→10:00 철수 · 패배 위로 보상 max(gold,60+20·ch)) · 주황 삼각 불꽃 화살 제거→먹선+금빛 코어 수묵 화살/착탄 · validate 3483 passed 0 failed (APK 60.95 MiB · AI 크레딧 0장)",
   "force": false
 }
